@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Canberk 👋
 
-<!--
-**tasimcanberk0/tasimcanberk0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+17 y/o developer from Ankara, Turkey 🇹🇷
 
-Here are some ideas to get you started:
+## 💰 What I've Built
+- **genclerdondurma.com** — niche web project, generated ₺8,500 revenue
+- **hasimotnissan.com** — niche web project, generated ₺10,000 revenue
+- **xcardetay.com** — niche web project, generated ₺5,000 revenue
+- Total: ₺23,500+ revenue from web-flip model at age 16-17
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+JavaScript · TypeScript · Python · HTML · CSS · React · Vercel
+
+## 🚀 Currently
+- Building new web products
+- Learning to ship SaaS
+- Open to remote work & collaborations
+
+## 📫 Contact
+tasimcanberk@gmail.com
