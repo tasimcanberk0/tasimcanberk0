@@ -4,7 +4,7 @@
 
 ## 💰 What I've Built
 - **genclerdondurma.com** — niche web project, generated ₺8,500 revenue
-- **hasimotnissan.com** — niche web project, generated ₺10,000 revenue
+- **hasimotonissan.com** — niche web project, generated ₺10,000 revenue
 - **xcardetay.com** — niche web project, generated ₺5,000 revenue
 - Total: ₺23,500+ revenue from web-flip model at age 16-17
 
