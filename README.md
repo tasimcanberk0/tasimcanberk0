@@ -1,6 +1,6 @@
 # Hi, I'm Canberk
 
-18 y/o developer from Ankara, Turkey 🇹🇷
+18 y/o developer from Turkiye.
 
 ##  What I've Built
 - **genclerdondurma.com** — niche web project, generated ₺8,500 revenue
